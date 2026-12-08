@@ -1,9 +1,7 @@
-<?php
-
-declare(strict_types=1);
+<?php declare(strict_types=1);
 
 if (empty($breadcrumbs) || !is_array($breadcrumbs)) {
-    return;
+  return;
 }
 ?>
 <nav aria-label="breadcrumb" class="mb-3">

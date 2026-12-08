@@ -2,6 +2,7 @@
 
 use App\Controllers\AuthController;
 use App\Controllers\DashboardController;
+use App\Controllers\BookController;
 use App\Core\Router;
 
 return static function (Router $router): void {
@@ -12,4 +13,12 @@ return static function (Router $router): void {
 
     // Dashboard
     $router->get('/', [DashboardController::class, 'index']);
+
+     // Books
+    $router->get('/books', [BookController::class, 'index']);
+    $router->get('/books/create', [BookController::class, 'create']);
+    $router->post('/books/store', [BookController::class, 'store']);
+    $router->get('/books/edit', [BookController::class, 'edit']);
+    $router->post('/books/update', [BookController::class, 'update']);
+    $router->post('/books/delete', [BookController::class, 'delete']);
 };

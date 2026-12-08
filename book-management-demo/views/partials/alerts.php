@@ -1,9 +1,7 @@
-<?php
-
-declare(strict_types=1);
+<?php declare(strict_types=1);
 
 if (empty($flash) || !is_array($flash)) {
-    return;
+  return;
 }
 
 $allowedTypes = ['success', 'danger', 'warning', 'info'];
